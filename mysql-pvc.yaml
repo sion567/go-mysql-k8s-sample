@@ -1,0 +1,10 @@
+apiVersion: v1
+kind: PersistentVolumeClaim  # 声明这是一个存储请求
+metadata:
+  name: mysql-pv-claim  # 稍后在 MySQL 的 Deployment 中，我们需要通过这个名字来“领取”这块硬盘。
+spec:
+  accessModes:
+    - ReadWriteOnce  # 读写模式。ReadWriteOnce (RWO) 表示这块硬盘只能被单个节点以读写方式挂载
+  resources:
+    requests:
+      storage: 1Gi  # 向 K8s 申请 1GB 的磁盘空间
