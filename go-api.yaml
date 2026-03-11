@@ -19,7 +19,7 @@ spec:
         command: ['sh', '-c', "until nc -zv mysql 3306; do echo waiting for mysql; sleep 2; done;"]
       containers:
       - name: go-api
-        image: go-api:v2
+        image: go-api:v1
         imagePullPolicy: Never # 强制使用本地镜像
         ports:
         - containerPort: 8080

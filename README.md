@@ -93,6 +93,9 @@ curl -X POST http://<URL>/api/users \
 
 GET http://<URL>/api/users
 
+# 仪表盘
+minikube dashboard
+
 ### 在 Gin 中增加 /metrics 接口最标准、最快捷的方法是使用官方推荐的 prometheus-gin 中间件。它能自动收集 HTTP 请求数、延迟、响应码等核心指标。
 启动程序后访问 http://localhost:8080/metrics，你会看到大量符合 Prometheus 标准格式 的文本，例如：
 gin_http_requests_total: 总请求量（按方法、路径、状态码分类）。
